@@ -1,0 +1,147 @@
+{
+  "stocks": [
+    {
+      "symbol": "RELIANCE",
+      "name": "Reliance Industries Limited",
+      "quantity": 2,
+      "purchasePrice": 1390.90,
+      "purchaseDate": "2024-01-01"
+    },
+    {
+      "symbol": "SWIGGY",
+      "name": "Swiggy",
+      "quantity": 1,
+      "purchasePrice": 397.20,
+      "purchaseDate": "2024-01-01"
+    },
+    {
+      "symbol": "HDFCBANK",
+      "name": "HDFC Bank Limited",
+      "quantity": 3,
+      "purchasePrice": 1007.65,
+      "purchaseDate": "2024-01-01"
+    },
+    {
+      "symbol": "SUZLON",
+      "name": "Suzlon Energy Limited",
+      "quantity": 40,
+      "purchasePrice": 52.82,
+      "purchaseDate": "2024-01-01"
+    },
+    {
+      "symbol": "SBIN",
+      "name": "State Bank of India",
+      "quantity": 2,
+      "purchasePrice": 887.05,
+      "purchaseDate": "2024-01-01"
+    },
+    {
+      "symbol": "INOXWIND",
+      "name": "Inox Wind Limited",
+      "quantity": 3,
+      "purchasePrice": 139.32,
+      "purchaseDate": "2024-01-01"
+    },
+    {
+      "symbol": "TATASTEEL",
+      "name": "Tata Steel Limited",
+      "quantity": 2,
+      "purchasePrice": 159.60,
+      "purchaseDate": "2024-01-01"
+    },
+    {
+      "symbol": "GAIL",
+      "name": "GAIL (India) Limited",
+      "quantity": 1,
+      "purchasePrice": 177.01,
+      "purchaseDate": "2024-01-01"
+    },
+    {
+      "symbol": "JINDALSTAIN",
+      "name": "Jindal Stainless Limited",
+      "quantity": 1,
+      "purchasePrice": 728.40,
+      "purchaseDate": "2024-01-01"
+    },
+    {
+      "symbol": "IOC",
+      "name": "Indian Oil Corporation Limited",
+      "quantity": 10,
+      "purchasePrice": 141.05,
+      "purchaseDate": "2024-01-01"
+    },
+    {
+      "symbol": "BEL",
+      "name": "Bharat Electronics Limited",
+      "quantity": 5,
+      "purchasePrice": 417.65,
+      "purchaseDate": "2024-01-01"
+    },
+    {
+      "symbol": "BAJFINANCE",
+      "name": "Bajaj Finance Limited",
+      "quantity": 1,
+      "purchasePrice": 884.20,
+      "purchaseDate": "2024-01-01"
+    },
+    {
+      "symbol": "APOLLOTYRE",
+      "name": "Apollo Tyres Limited",
+      "quantity": 1,
+      "purchasePrice": 438.50,
+      "purchaseDate": "2024-01-01"
+    },
+    {
+      "symbol": "HINDCOPPER",
+      "name": "Hindustan Copper Limited",
+      "quantity": 6,
+      "purchasePrice": 239.78,
+      "purchaseDate": "2024-01-01"
+    },
+    {
+      "symbol": "HFCL",
+      "name": "HFCL Limited",
+      "quantity": 10,
+      "purchasePrice": 74.28,
+      "purchaseDate": "2024-01-01"
+    },
+    {
+      "symbol": "SCHNEIDER",
+      "name": "Schneider Electric Infrastructure Limited",
+      "quantity": 2,
+      "purchasePrice": 855.95,
+      "purchaseDate": "2024-01-01"
+    },
+    {
+      "symbol": "SILVERBEES",
+      "name": "SILVERBEES",
+      "quantity": 55,
+      "purchasePrice": 136.95,
+      "purchaseDate": "2024-01-01"
+    },
+    {
+      "symbol": "TATAGOLD",
+      "name": "TATA GOLD ETF",
+      "quantity": 11,
+      "purchasePrice": 12.33,
+      "purchaseDate": "2024-01-01"
+    }
+  ],
+  "sips": [
+    {
+      "symbol": "NIPPONINDIA",
+      "name": "Nippon India Large Cap Fund Direct Growth",
+      "monthlyAmount": 2000,
+      "startDate": "2024-01-01",
+      "durationMonths": 12
+    },
+    {
+      "symbol": "EDELWEISS",
+      "name": "Edelweiss Greater China Equity Off shore Fund Direct Growth",
+      "monthlyAmount": 1000,
+      "startDate": "2024-01-01",
+      "durationMonths": 12
+    }
+  ]
+}
+

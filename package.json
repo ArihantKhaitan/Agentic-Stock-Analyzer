@@ -1,0 +1,53 @@
+{
+  "name": "agentic-stock-analyzer",
+  "version": "0.1.0",
+  "private": true,
+  "dependencies": {
+    "autoprefixer": "^10.4.16",
+    "axios": "^1.13.1",
+    "chart.js": "^4.4.0",
+    "cheerio": "^1.0.0-rc.12",
+    "concurrently": "^8.2.2",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "express": "^4.21.2",
+    "lucide-react": "^0.542.0",
+    "mathjs": "^11.11.0",
+    "moment": "^2.29.4",
+    "natural": "^6.10.3",
+    "node-fetch": "^2.7.0",
+    "postcss": "^8.4.31",
+    "react": "^19.2.0",
+    "react-chartjs-2": "^5.2.0",
+    "react-dom": "^19.2.0",
+    "react-scripts": "^5.0.1",
+    "simple-statistics": "^7.8.2",
+    "tailwindcss": "^3.4.1"
+  },
+  "scripts": {
+    "start": "react-scripts start",
+    "start:win": "set PORT=3002&& react-scripts start",
+    "build": "react-scripts build",
+    "eject": "react-scripts eject",
+    "server": "set SERVER_PORT=5001&& node start-server.js",
+    "dev": "concurrently -n \"SERVER,CLIENT\" -c \"blue,green\" \"npm run server\" \"npm run start:win\""
+  },
+  "eslintConfig": {
+    "extends": [
+      "react-app",
+      "react-app/jest"
+    ]
+  },
+  "browserslist": {
+    "production": [
+      ">0.2%",
+      "not dead",
+      "not op_mini all"
+    ],
+    "development": [
+      "last 1 chrome version",
+      "last 1 firefox version",
+      "last 1 safari version"
+    ]
+  }
+}
